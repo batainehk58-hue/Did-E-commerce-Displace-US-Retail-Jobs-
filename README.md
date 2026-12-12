@@ -6,8 +6,6 @@
 
 Every estimate, table and figure in the article and in its supplementary tables is produced by the code below from the files in `data/raw/`.
 
-This version replaces the earlier one. `Replication_Code.zip` in the repository root belongs to a previous version of the study and does not reproduce the current results.
-
 ## Folders
 
 | Folder | Contents |
