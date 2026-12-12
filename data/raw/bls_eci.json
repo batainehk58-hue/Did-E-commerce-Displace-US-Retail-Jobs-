@@ -1,0 +1,12836 @@
+{
+"CIS2024120000000I": [
+{
+"year": "2009",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "110.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "109.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "108.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "108.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "108.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "107.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "107.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "106.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "106.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "104.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "104.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "103.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "102.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "101.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "100.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "100.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "100.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "99.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "98.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "98.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "97.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "96.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "96.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "95.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "95.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "95.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "93.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "93.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "93.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "93.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "93.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "91.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "91.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "89.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "89.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "88.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "143.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "142.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "140.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "139.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "137.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "137.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "136.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "134.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "133.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "132.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "131.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "130.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "129.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "128.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "127.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "126.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "125.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "124.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "123.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "121.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "121.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "120.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "119.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "118.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "118.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "117.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "117.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "116.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "115.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "115.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "115.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "115.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "114.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "113.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "112.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "112.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "112.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "111.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "111.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "111.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"latest": "true",
+"value": "191.017",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "189.630",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "187.498",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "185.901",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "184.812",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "183.333",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "181.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "180.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "179.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "177.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "175.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "175.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "173.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "172.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "170.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "168.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "166.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "164.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "161.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "159.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "154.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "152.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "150.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "148.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "146.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "145.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "144.3",
+"footnotes": [
+{}
+]
+}
+],
+"CIS2020000000000I": [
+{
+"year": "2009",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "111.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "110.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "110.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "109.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "109.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "109.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "108.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "107.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "106.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "105.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "105.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "104.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "103.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "102.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "101.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "100.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "100.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "99.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "98.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "98.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "97.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "97.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "96.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "95.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "95.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "94.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "93.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "93.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "92.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "92.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "91.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "90.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "90.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "89.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "88.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "87.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "138.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "137.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "136.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "135.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "134.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "133.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "132.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "132.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "130.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "129.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "129.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "128.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "127.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "126.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "126.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "125.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "124.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "123.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "122.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "122.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "121.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "121.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "120.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "119.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "119.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "118.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "118.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "117.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "116.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "116.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "115.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "115.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "114.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "114.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "113.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "113.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "112.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "112.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "111.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "111.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"latest": "true",
+"value": "180.402",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "179.010",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "177.498",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "176.233",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "174.948",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "173.563",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "171.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "170.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "168.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "167.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "166.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "164.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "162.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "161.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "159.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "157.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "155.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "154.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "151.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "149.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "148.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "145.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "144.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q04",
+"periodName": "4th Quarter",
+"value": "142.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q03",
+"periodName": "3rd Quarter",
+"value": "141.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q02",
+"periodName": "2nd Quarter",
+"value": "140.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "Q01",
+"periodName": "1st Quarter",
+"value": "140.3",
+"footnotes": [
+{}
+]
+}
+],
+"CES0500000008": [
+{
+"year": "2009",
+"period": "M12",
+"periodName": "December",
+"value": "18.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M11",
+"periodName": "November",
+"value": "18.80",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M10",
+"periodName": "October",
+"value": "18.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M09",
+"periodName": "September",
+"value": "18.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M08",
+"periodName": "August",
+"value": "18.67",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M07",
+"periodName": "July",
+"value": "18.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M06",
+"periodName": "June",
+"value": "18.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M05",
+"periodName": "May",
+"value": "18.53",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M04",
+"periodName": "April",
+"value": "18.52",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M03",
+"periodName": "March",
+"value": "18.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M02",
+"periodName": "February",
+"value": "18.44",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M01",
+"periodName": "January",
+"value": "18.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M12",
+"periodName": "December",
+"value": "18.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M11",
+"periodName": "November",
+"value": "18.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M10",
+"periodName": "October",
+"value": "18.25",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M09",
+"periodName": "September",
+"value": "18.20",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M08",
+"periodName": "August",
+"value": "18.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M07",
+"periodName": "July",
+"value": "18.10",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M06",
+"periodName": "June",
+"value": "18.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M05",
+"periodName": "May",
+"value": "17.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M04",
+"periodName": "April",
+"value": "17.92",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M03",
+"periodName": "March",
+"value": "17.87",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M02",
+"periodName": "February",
+"value": "17.80",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M01",
+"periodName": "January",
+"value": "17.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M12",
+"periodName": "December",
+"value": "17.68",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M11",
+"periodName": "November",
+"value": "17.63",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M10",
+"periodName": "October",
+"value": "17.58",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M09",
+"periodName": "September",
+"value": "17.55",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M08",
+"periodName": "August",
+"value": "17.50",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M07",
+"periodName": "July",
+"value": "17.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M06",
+"periodName": "June",
+"value": "17.41",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M05",
+"periodName": "May",
+"value": "17.34",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M04",
+"periodName": "April",
+"value": "17.27",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M03",
+"periodName": "March",
+"value": "17.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M02",
+"periodName": "February",
+"value": "17.16",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M01",
+"periodName": "January",
+"value": "17.09",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M12",
+"periodName": "December",
+"value": "17.05",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M11",
+"periodName": "November",
+"value": "16.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M10",
+"periodName": "October",
+"value": "16.93",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M09",
+"periodName": "September",
+"value": "16.87",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M08",
+"periodName": "August",
+"value": "16.82",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M07",
+"periodName": "July",
+"value": "16.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M06",
+"periodName": "June",
+"value": "16.72",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M05",
+"periodName": "May",
+"value": "16.65",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M04",
+"periodName": "April",
+"value": "16.63",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M03",
+"periodName": "March",
+"value": "16.54",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M02",
+"periodName": "February",
+"value": "16.48",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M01",
+"periodName": "January",
+"value": "16.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M12",
+"periodName": "December",
+"value": "16.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M11",
+"periodName": "November",
+"value": "16.30",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M10",
+"periodName": "October",
+"value": "16.28",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M09",
+"periodName": "September",
+"value": "16.19",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M08",
+"periodName": "August",
+"value": "16.17",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M07",
+"periodName": "July",
+"value": "16.15",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M06",
+"periodName": "June",
+"value": "16.08",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M05",
+"periodName": "May",
+"value": "16.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M04",
+"periodName": "April",
+"value": "16.01",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M03",
+"periodName": "March",
+"value": "15.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M02",
+"periodName": "February",
+"value": "15.93",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M01",
+"periodName": "January",
+"value": "15.90",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M12",
+"periodName": "December",
+"value": "15.86",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M11",
+"periodName": "November",
+"value": "15.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M10",
+"periodName": "October",
+"value": "15.81",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M09",
+"periodName": "September",
+"value": "15.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M08",
+"periodName": "August",
+"value": "15.73",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M07",
+"periodName": "July",
+"value": "15.69",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M06",
+"periodName": "June",
+"value": "15.67",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M05",
+"periodName": "May",
+"value": "15.63",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M04",
+"periodName": "April",
+"value": "15.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M03",
+"periodName": "March",
+"value": "15.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M02",
+"periodName": "February",
+"value": "15.53",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M01",
+"periodName": "January",
+"value": "15.51",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M12",
+"periodName": "December",
+"value": "15.47",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M11",
+"periodName": "November",
+"value": "15.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M10",
+"periodName": "October",
+"value": "15.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M09",
+"periodName": "September",
+"value": "15.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M08",
+"periodName": "August",
+"value": "15.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M07",
+"periodName": "July",
+"value": "15.40",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M06",
+"periodName": "June",
+"value": "15.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M05",
+"periodName": "May",
+"value": "15.33",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M04",
+"periodName": "April",
+"value": "15.28",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M03",
+"periodName": "March",
+"value": "15.27",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M02",
+"periodName": "February",
+"value": "15.28",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M01",
+"periodName": "January",
+"value": "15.21",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M12",
+"periodName": "December",
+"value": "15.20",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M11",
+"periodName": "November",
+"value": "15.15",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M10",
+"periodName": "October",
+"value": "15.12",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M09",
+"periodName": "September",
+"value": "15.05",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M08",
+"periodName": "August",
+"value": "15.02",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M07",
+"periodName": "July",
+"value": "14.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M06",
+"periodName": "June",
+"value": "14.93",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M05",
+"periodName": "May",
+"value": "14.88",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M04",
+"periodName": "April",
+"value": "14.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M03",
+"periodName": "March",
+"value": "14.82",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M02",
+"periodName": "February",
+"value": "14.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M01",
+"periodName": "January",
+"value": "14.76",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M12",
+"periodName": "December",
+"value": "14.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M11",
+"periodName": "November",
+"value": "14.72",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M10",
+"periodName": "October",
+"value": "14.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M09",
+"periodName": "September",
+"value": "14.62",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M08",
+"periodName": "August",
+"value": "14.60",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M07",
+"periodName": "July",
+"value": "14.55",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M06",
+"periodName": "June",
+"value": "14.54",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M05",
+"periodName": "May",
+"value": "14.50",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M04",
+"periodName": "April",
+"value": "14.44",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M03",
+"periodName": "March",
+"value": "14.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M02",
+"periodName": "February",
+"value": "14.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M01",
+"periodName": "January",
+"value": "14.29",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M12",
+"periodName": "December",
+"value": "14.29",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M11",
+"periodName": "November",
+"value": "14.23",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M10",
+"periodName": "October",
+"value": "14.17",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M09",
+"periodName": "September",
+"value": "14.13",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M08",
+"periodName": "August",
+"value": "14.07",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M07",
+"periodName": "July",
+"value": "14.02",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M06",
+"periodName": "June",
+"value": "13.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M05",
+"periodName": "May",
+"value": "13.93",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M04",
+"periodName": "April",
+"value": "13.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M03",
+"periodName": "March",
+"value": "13.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M02",
+"periodName": "February",
+"value": "13.80",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M01",
+"periodName": "January",
+"value": "13.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "23.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "23.83",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "23.75",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "23.68",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "23.61",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "23.53",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "23.48",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "23.40",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "23.33",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "23.29",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "23.19",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "23.13",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "23.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "23.00",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "22.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "22.86",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "22.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "22.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "22.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "22.60",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "22.55",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "22.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "22.41",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "22.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "22.29",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "22.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "22.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "22.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "22.10",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "22.07",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "22.02",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "21.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "21.94",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "21.88",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "21.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "21.82",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M12",
+"periodName": "December",
+"value": "21.76",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M11",
+"periodName": "November",
+"value": "21.71",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M10",
+"periodName": "October",
+"value": "21.71",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M09",
+"periodName": "September",
+"value": "21.62",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M08",
+"periodName": "August",
+"value": "21.60",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M07",
+"periodName": "July",
+"value": "21.58",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M06",
+"periodName": "June",
+"value": "21.52",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M05",
+"periodName": "May",
+"value": "21.48",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M04",
+"periodName": "April",
+"value": "21.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M03",
+"periodName": "March",
+"value": "21.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M02",
+"periodName": "February",
+"value": "21.33",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M01",
+"periodName": "January",
+"value": "21.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M12",
+"periodName": "December",
+"value": "21.23",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M11",
+"periodName": "November",
+"value": "21.21",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M10",
+"periodName": "October",
+"value": "21.19",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M09",
+"periodName": "September",
+"value": "21.09",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M08",
+"periodName": "August",
+"value": "21.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M07",
+"periodName": "July",
+"value": "21.03",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M06",
+"periodName": "June",
+"value": "21.00",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M05",
+"periodName": "May",
+"value": "20.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M04",
+"periodName": "April",
+"value": "20.92",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M03",
+"periodName": "March",
+"value": "20.91",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M02",
+"periodName": "February",
+"value": "20.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M01",
+"periodName": "January",
+"value": "20.80",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M12",
+"periodName": "December",
+"value": "20.71",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M11",
+"periodName": "November",
+"value": "20.77",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M10",
+"periodName": "October",
+"value": "20.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M09",
+"periodName": "September",
+"value": "20.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M08",
+"periodName": "August",
+"value": "20.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M07",
+"periodName": "July",
+"value": "20.61",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M06",
+"periodName": "June",
+"value": "20.60",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M05",
+"periodName": "May",
+"value": "20.53",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M04",
+"periodName": "April",
+"value": "20.51",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M03",
+"periodName": "March",
+"value": "20.50",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M02",
+"periodName": "February",
+"value": "20.51",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M01",
+"periodName": "January",
+"value": "20.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M12",
+"periodName": "December",
+"value": "20.34",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M11",
+"periodName": "November",
+"value": "20.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M10",
+"periodName": "October",
+"value": "20.25",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M09",
+"periodName": "September",
+"value": "20.23",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M08",
+"periodName": "August",
+"value": "20.17",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M07",
+"periodName": "July",
+"value": "20.14",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M06",
+"periodName": "June",
+"value": "20.13",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M05",
+"periodName": "May",
+"value": "20.05",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M04",
+"periodName": "April",
+"value": "20.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M03",
+"periodName": "March",
+"value": "20.01",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M02",
+"periodName": "February",
+"value": "19.99",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M01",
+"periodName": "January",
+"value": "19.93",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M12",
+"periodName": "December",
+"value": "19.90",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M11",
+"periodName": "November",
+"value": "19.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M10",
+"periodName": "October",
+"value": "19.79",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M09",
+"periodName": "September",
+"value": "19.79",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M08",
+"periodName": "August",
+"value": "19.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M07",
+"periodName": "July",
+"value": "19.75",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M06",
+"periodName": "June",
+"value": "19.71",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M05",
+"periodName": "May",
+"value": "19.68",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M04",
+"periodName": "April",
+"value": "19.68",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M03",
+"periodName": "March",
+"value": "19.64",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M02",
+"periodName": "February",
+"value": "19.58",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M01",
+"periodName": "January",
+"value": "19.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M12",
+"periodName": "December",
+"value": "19.57",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M11",
+"periodName": "November",
+"value": "19.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M10",
+"periodName": "October",
+"value": "19.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M09",
+"periodName": "September",
+"value": "19.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M08",
+"periodName": "August",
+"value": "19.47",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M07",
+"periodName": "July",
+"value": "19.48",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M06",
+"periodName": "June",
+"value": "19.41",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M05",
+"periodName": "May",
+"value": "19.41",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M04",
+"periodName": "April",
+"value": "19.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M03",
+"periodName": "March",
+"value": "19.30",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M02",
+"periodName": "February",
+"value": "19.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M01",
+"periodName": "January",
+"value": "19.33",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M12",
+"periodName": "December",
+"value": "19.23",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M11",
+"periodName": "November",
+"value": "19.21",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M10",
+"periodName": "October",
+"value": "19.21",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M09",
+"periodName": "September",
+"value": "19.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M08",
+"periodName": "August",
+"value": "19.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M07",
+"periodName": "July",
+"value": "19.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M06",
+"periodName": "June",
+"value": "19.03",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M05",
+"periodName": "May",
+"value": "19.01",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M04",
+"periodName": "April",
+"value": "18.96",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M03",
+"periodName": "March",
+"value": "18.92",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M02",
+"periodName": "February",
+"value": "18.91",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M01",
+"periodName": "January",
+"value": "18.88",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M11",
+"periodName": "November",
+"latest": "true",
+"value": "32.86",
+"footnotes": [
+{
+"code": "P",
+"text": "preliminary"
+}
+]
+},
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"value": "32.78",
+"footnotes": [
+{
+"code": "P",
+"text": "preliminary"
+}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "32.64",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "32.55",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "32.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "32.38",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "32.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "32.23",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "32.12",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "32.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "31.94",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "31.83",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "31.79",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "31.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "31.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "31.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "31.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "31.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "31.20",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "31.09",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "31.02",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "30.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "30.79",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "30.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "30.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "30.48",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "30.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "30.27",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "30.16",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "30.07",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "29.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "29.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "29.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "29.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "29.61",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "29.47",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "29.37",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "29.26",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "29.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "29.06",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "29.01",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "28.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "28.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "28.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "28.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "28.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "28.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "28.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "28.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "27.99",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "27.87",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "27.75",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "27.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "27.52",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "27.40",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "27.28",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "27.10",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "26.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "26.91",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "26.76",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "26.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "26.45",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "26.30",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "26.12",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "25.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "25.82",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "25.68",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "25.52",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "25.33",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "25.25",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "25.16",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "25.16",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "24.94",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "24.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "24.82",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "24.80",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "24.69",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "24.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "24.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "25.14",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "24.12",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "24.03",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "23.91",
+"footnotes": [
+{}
+]
+}
+],
+"CES0500000003": [
+{
+"year": "2009",
+"period": "M12",
+"periodName": "December",
+"value": "22.37",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M11",
+"periodName": "November",
+"value": "22.34",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M10",
+"periodName": "October",
+"value": "22.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M09",
+"periodName": "September",
+"value": "22.27",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M08",
+"periodName": "August",
+"value": "22.23",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M07",
+"periodName": "July",
+"value": "22.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M06",
+"periodName": "June",
+"value": "22.14",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M05",
+"periodName": "May",
+"value": "22.12",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M04",
+"periodName": "April",
+"value": "22.10",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M03",
+"periodName": "March",
+"value": "22.05",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M02",
+"periodName": "February",
+"value": "21.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M01",
+"periodName": "January",
+"value": "21.96",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M12",
+"periodName": "December",
+"value": "21.95",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M11",
+"periodName": "November",
+"value": "21.86",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M10",
+"periodName": "October",
+"value": "21.76",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M09",
+"periodName": "September",
+"value": "21.73",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M08",
+"periodName": "August",
+"value": "21.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M07",
+"periodName": "July",
+"value": "21.60",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M06",
+"periodName": "June",
+"value": "21.52",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M05",
+"periodName": "May",
+"value": "21.47",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M04",
+"periodName": "April",
+"value": "21.38",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M03",
+"periodName": "March",
+"value": "21.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M02",
+"periodName": "February",
+"value": "21.27",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M01",
+"periodName": "January",
+"value": "21.19",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M12",
+"periodName": "December",
+"value": "21.16",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M11",
+"periodName": "November",
+"value": "21.12",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M10",
+"periodName": "October",
+"value": "21.06",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M09",
+"periodName": "September",
+"value": "21.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M08",
+"periodName": "August",
+"value": "21.00",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M07",
+"periodName": "July",
+"value": "20.94",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M06",
+"periodName": "June",
+"value": "20.95",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M05",
+"periodName": "May",
+"value": "20.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M04",
+"periodName": "April",
+"value": "20.79",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M03",
+"periodName": "March",
+"value": "20.72",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M02",
+"periodName": "February",
+"value": "20.68",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M01",
+"periodName": "January",
+"value": "20.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M12",
+"periodName": "December",
+"value": "20.58",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M11",
+"periodName": "November",
+"value": "20.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M10",
+"periodName": "October",
+"value": "20.42",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M09",
+"periodName": "September",
+"value": "20.40",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M08",
+"periodName": "August",
+"value": "20.32",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M07",
+"periodName": "July",
+"value": "20.29",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M06",
+"periodName": "June",
+"value": "20.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M05",
+"periodName": "May",
+"value": "20.13",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M04",
+"periodName": "April",
+"value": "20.17",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M03",
+"periodName": "March",
+"value": "20.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "28.38",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "28.34",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "28.24",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "28.16",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "28.14",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "28.03",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "27.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "27.88",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "27.79",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "27.77",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "27.69",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "27.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "27.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "27.44",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "27.37",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "27.32",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "27.21",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "27.10",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "27.03",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "26.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "26.91",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "26.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "26.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "26.72",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "26.63",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "26.54",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "26.50",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "26.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "26.37",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "26.35",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "26.26",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "26.21",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "26.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "26.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "26.07",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "26.00",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M12",
+"periodName": "December",
+"value": "25.93",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M11",
+"periodName": "November",
+"value": "25.90",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M10",
+"periodName": "October",
+"value": "25.90",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M09",
+"periodName": "September",
+"value": "25.77",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M08",
+"periodName": "August",
+"value": "25.71",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M07",
+"periodName": "July",
+"value": "25.69",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M06",
+"periodName": "June",
+"value": "25.62",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M05",
+"periodName": "May",
+"value": "25.58",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M04",
+"periodName": "April",
+"value": "25.53",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M03",
+"periodName": "March",
+"value": "25.45",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M02",
+"periodName": "February",
+"value": "25.38",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M01",
+"periodName": "January",
+"value": "25.37",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M12",
+"periodName": "December",
+"value": "25.25",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M11",
+"periodName": "November",
+"value": "25.25",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M10",
+"periodName": "October",
+"value": "25.20",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M09",
+"periodName": "September",
+"value": "25.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M08",
+"periodName": "August",
+"value": "25.10",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M07",
+"periodName": "July",
+"value": "25.01",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M06",
+"periodName": "June",
+"value": "24.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M05",
+"periodName": "May",
+"value": "24.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M04",
+"periodName": "April",
+"value": "24.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M03",
+"periodName": "March",
+"value": "24.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M02",
+"periodName": "February",
+"value": "24.79",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M01",
+"periodName": "January",
+"value": "24.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M12",
+"periodName": "December",
+"value": "24.63",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M11",
+"periodName": "November",
+"value": "24.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M10",
+"periodName": "October",
+"value": "24.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M09",
+"periodName": "September",
+"value": "24.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M08",
+"periodName": "August",
+"value": "24.54",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M07",
+"periodName": "July",
+"value": "24.48",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M06",
+"periodName": "June",
+"value": "24.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M05",
+"periodName": "May",
+"value": "24.40",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M04",
+"periodName": "April",
+"value": "24.34",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M03",
+"periodName": "March",
+"value": "24.31",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M02",
+"periodName": "February",
+"value": "24.33",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M01",
+"periodName": "January",
+"value": "24.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M12",
+"periodName": "December",
+"value": "24.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M11",
+"periodName": "November",
+"value": "24.16",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M10",
+"periodName": "October",
+"value": "24.09",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M09",
+"periodName": "September",
+"value": "24.06",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M08",
+"periodName": "August",
+"value": "24.02",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M07",
+"periodName": "July",
+"value": "23.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M06",
+"periodName": "June",
+"value": "23.96",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M05",
+"periodName": "May",
+"value": "23.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M04",
+"periodName": "April",
+"value": "23.87",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M03",
+"periodName": "March",
+"value": "23.80",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M02",
+"periodName": "February",
+"value": "23.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M01",
+"periodName": "January",
+"value": "23.74",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M12",
+"periodName": "December",
+"value": "23.72",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M11",
+"periodName": "November",
+"value": "23.63",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M10",
+"periodName": "October",
+"value": "23.56",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M09",
+"periodName": "September",
+"value": "23.57",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M08",
+"periodName": "August",
+"value": "23.48",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M07",
+"periodName": "July",
+"value": "23.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M06",
+"periodName": "June",
+"value": "23.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M05",
+"periodName": "May",
+"value": "23.41",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M04",
+"periodName": "April",
+"value": "23.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M03",
+"periodName": "March",
+"value": "23.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M02",
+"periodName": "February",
+"value": "23.28",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M01",
+"periodName": "January",
+"value": "23.26",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M12",
+"periodName": "December",
+"value": "23.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M11",
+"periodName": "November",
+"value": "23.19",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M10",
+"periodName": "October",
+"value": "23.18",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M09",
+"periodName": "September",
+"value": "23.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M08",
+"periodName": "August",
+"value": "23.06",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M07",
+"periodName": "July",
+"value": "23.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M06",
+"periodName": "June",
+"value": "23.00",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M05",
+"periodName": "May",
+"value": "22.97",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M04",
+"periodName": "April",
+"value": "22.91",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M03",
+"periodName": "March",
+"value": "22.87",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M02",
+"periodName": "February",
+"value": "22.87",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M01",
+"periodName": "January",
+"value": "22.87",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M12",
+"periodName": "December",
+"value": "22.76",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M11",
+"periodName": "November",
+"value": "22.73",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M10",
+"periodName": "October",
+"value": "22.73",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M09",
+"periodName": "September",
+"value": "22.67",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M08",
+"periodName": "August",
+"value": "22.62",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M07",
+"periodName": "July",
+"value": "22.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M06",
+"periodName": "June",
+"value": "22.53",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M05",
+"periodName": "May",
+"value": "22.51",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M04",
+"periodName": "April",
+"value": "22.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M03",
+"periodName": "March",
+"value": "22.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M02",
+"periodName": "February",
+"value": "22.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M01",
+"periodName": "January",
+"value": "22.40",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M11",
+"periodName": "November",
+"latest": "true",
+"value": "38.10",
+"footnotes": [
+{
+"code": "P",
+"text": "preliminary"
+}
+]
+},
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"value": "38.02",
+"footnotes": [
+{
+"code": "P",
+"text": "preliminary"
+}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "37.88",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "37.76",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "37.64",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "37.59",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "37.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "37.41",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "37.35",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "37.27",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "37.15",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "37.02",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "37.00",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "36.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "36.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "36.62",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "36.47",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "36.36",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "36.28",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "36.12",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "36.11",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "35.94",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "35.84",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "35.69",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "35.60",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "35.46",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "35.34",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "35.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "35.08",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "35.01",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "34.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "34.76",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "34.65",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "34.52",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "34.47",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "34.29",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "34.17",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "34.08",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "34.01",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "33.89",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "33.85",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "33.69",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "33.50",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "33.43",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "33.27",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "33.15",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "33.02",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "32.94",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "32.82",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "32.70",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "32.57",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "32.44",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "32.34",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "32.19",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "32.10",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "31.96",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "31.80",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "31.64",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "31.60",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "31.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "31.23",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "31.14",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "30.98",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "30.78",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "30.66",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "30.54",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "30.41",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "30.22",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "30.03",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "30.05",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "29.93",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "29.91",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "29.64",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "29.54",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "29.51",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "29.49",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "29.39",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "29.38",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "29.72",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "30.04",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "28.73",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "28.54",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "28.43",
+"footnotes": [
+{}
+]
+}
+],
+"CES4349300007": [
+{
+"year": "2009",
+"period": "M12",
+"periodName": "December",
+"value": "39.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M11",
+"periodName": "November",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M10",
+"periodName": "October",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M09",
+"periodName": "September",
+"value": "40.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M08",
+"periodName": "August",
+"value": "39.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M07",
+"periodName": "July",
+"value": "39.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M06",
+"periodName": "June",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M05",
+"periodName": "May",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M04",
+"periodName": "April",
+"value": "39.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M03",
+"periodName": "March",
+"value": "37.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M02",
+"periodName": "February",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M01",
+"periodName": "January",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M12",
+"periodName": "December",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M11",
+"periodName": "November",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M10",
+"periodName": "October",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M09",
+"periodName": "September",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M08",
+"periodName": "August",
+"value": "39.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M07",
+"periodName": "July",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M06",
+"periodName": "June",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M05",
+"periodName": "May",
+"value": "39.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M04",
+"periodName": "April",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M03",
+"periodName": "March",
+"value": "39.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M02",
+"periodName": "February",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M01",
+"periodName": "January",
+"value": "39.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M12",
+"periodName": "December",
+"value": "39.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M11",
+"periodName": "November",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M10",
+"periodName": "October",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M09",
+"periodName": "September",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M08",
+"periodName": "August",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M07",
+"periodName": "July",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M06",
+"periodName": "June",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M05",
+"periodName": "May",
+"value": "38.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M04",
+"periodName": "April",
+"value": "37.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M03",
+"periodName": "March",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M02",
+"periodName": "February",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M01",
+"periodName": "January",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M12",
+"periodName": "December",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M11",
+"periodName": "November",
+"value": "38.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M10",
+"periodName": "October",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M09",
+"periodName": "September",
+"value": "38.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M08",
+"periodName": "August",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M07",
+"periodName": "July",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M06",
+"periodName": "June",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M05",
+"periodName": "May",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M04",
+"periodName": "April",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M03",
+"periodName": "March",
+"value": "37.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M02",
+"periodName": "February",
+"value": "37.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M01",
+"periodName": "January",
+"value": "37.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M12",
+"periodName": "December",
+"value": "37.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M11",
+"periodName": "November",
+"value": "37.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M10",
+"periodName": "October",
+"value": "37.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M09",
+"periodName": "September",
+"value": "37.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M08",
+"periodName": "August",
+"value": "36.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M07",
+"periodName": "July",
+"value": "37.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M06",
+"periodName": "June",
+"value": "36.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M05",
+"periodName": "May",
+"value": "36.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M04",
+"periodName": "April",
+"value": "36.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M03",
+"periodName": "March",
+"value": "36.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M02",
+"periodName": "February",
+"value": "36.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M01",
+"periodName": "January",
+"value": "37.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M12",
+"periodName": "December",
+"value": "37.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M11",
+"periodName": "November",
+"value": "37.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M10",
+"periodName": "October",
+"value": "37.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M09",
+"periodName": "September",
+"value": "37.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M08",
+"periodName": "August",
+"value": "37.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M07",
+"periodName": "July",
+"value": "36.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M06",
+"periodName": "June",
+"value": "37.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M05",
+"periodName": "May",
+"value": "37.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M04",
+"periodName": "April",
+"value": "37.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M03",
+"periodName": "March",
+"value": "37.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M02",
+"periodName": "February",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M01",
+"periodName": "January",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M12",
+"periodName": "December",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M11",
+"periodName": "November",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M10",
+"periodName": "October",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M09",
+"periodName": "September",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M08",
+"periodName": "August",
+"value": "37.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M07",
+"periodName": "July",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M06",
+"periodName": "June",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M05",
+"periodName": "May",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M04",
+"periodName": "April",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M03",
+"periodName": "March",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M02",
+"periodName": "February",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M01",
+"periodName": "January",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M12",
+"periodName": "December",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M11",
+"periodName": "November",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M10",
+"periodName": "October",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M09",
+"periodName": "September",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M08",
+"periodName": "August",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M07",
+"periodName": "July",
+"value": "38.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M06",
+"periodName": "June",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M05",
+"periodName": "May",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M04",
+"periodName": "April",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M03",
+"periodName": "March",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M02",
+"periodName": "February",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M01",
+"periodName": "January",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M12",
+"periodName": "December",
+"value": "36.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M11",
+"periodName": "November",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M10",
+"periodName": "October",
+"value": "37.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M09",
+"periodName": "September",
+"value": "38.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M08",
+"periodName": "August",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M07",
+"periodName": "July",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M06",
+"periodName": "June",
+"value": "38.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M05",
+"periodName": "May",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M04",
+"periodName": "April",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M03",
+"periodName": "March",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M02",
+"periodName": "February",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M01",
+"periodName": "January",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M12",
+"periodName": "December",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M11",
+"periodName": "November",
+"value": "38.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M10",
+"periodName": "October",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M09",
+"periodName": "September",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M08",
+"periodName": "August",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M07",
+"periodName": "July",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M06",
+"periodName": "June",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M05",
+"periodName": "May",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M04",
+"periodName": "April",
+"value": "39.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M03",
+"periodName": "March",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M02",
+"periodName": "February",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M01",
+"periodName": "January",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "40.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "39.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "40.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "39.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "40.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "40.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "40.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "41.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "41.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "41.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "41.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "41.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "41.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "40.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "40.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "41.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "40.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "40.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "40.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "41.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "41.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "42.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M12",
+"periodName": "December",
+"value": "42.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M11",
+"periodName": "November",
+"value": "41.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M10",
+"periodName": "October",
+"value": "43.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M09",
+"periodName": "September",
+"value": "43.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M08",
+"periodName": "August",
+"value": "43.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M07",
+"periodName": "July",
+"value": "43.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M06",
+"periodName": "June",
+"value": "42.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M05",
+"periodName": "May",
+"value": "43.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M04",
+"periodName": "April",
+"value": "42.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M03",
+"periodName": "March",
+"value": "43.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M02",
+"periodName": "February",
+"value": "43.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M01",
+"periodName": "January",
+"value": "43.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M12",
+"periodName": "December",
+"value": "42.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M11",
+"periodName": "November",
+"value": "41.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M10",
+"periodName": "October",
+"value": "40.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M09",
+"periodName": "September",
+"value": "43.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M08",
+"periodName": "August",
+"value": "41.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M07",
+"periodName": "July",
+"value": "41.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M06",
+"periodName": "June",
+"value": "41.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M05",
+"periodName": "May",
+"value": "41.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M04",
+"periodName": "April",
+"value": "41.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M03",
+"periodName": "March",
+"value": "41.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M02",
+"periodName": "February",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M01",
+"periodName": "January",
+"value": "40.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M12",
+"periodName": "December",
+"value": "42.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M11",
+"periodName": "November",
+"value": "41.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M10",
+"periodName": "October",
+"value": "41.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M09",
+"periodName": "September",
+"value": "41.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M08",
+"periodName": "August",
+"value": "41.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M07",
+"periodName": "July",
+"value": "41.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M06",
+"periodName": "June",
+"value": "41.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M05",
+"periodName": "May",
+"value": "41.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M04",
+"periodName": "April",
+"value": "42.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M03",
+"periodName": "March",
+"value": "42.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M02",
+"periodName": "February",
+"value": "41.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M01",
+"periodName": "January",
+"value": "42.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M12",
+"periodName": "December",
+"value": "43.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M11",
+"periodName": "November",
+"value": "41.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M10",
+"periodName": "October",
+"value": "42.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M09",
+"periodName": "September",
+"value": "41.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M08",
+"periodName": "August",
+"value": "41.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M07",
+"periodName": "July",
+"value": "41.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M06",
+"periodName": "June",
+"value": "41.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M05",
+"periodName": "May",
+"value": "42.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M04",
+"periodName": "April",
+"value": "42.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M03",
+"periodName": "March",
+"value": "42.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M02",
+"periodName": "February",
+"value": "42.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M01",
+"periodName": "January",
+"value": "41.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M12",
+"periodName": "December",
+"value": "41.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M11",
+"periodName": "November",
+"value": "41.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M10",
+"periodName": "October",
+"value": "41.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M09",
+"periodName": "September",
+"value": "40.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M08",
+"periodName": "August",
+"value": "40.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M07",
+"periodName": "July",
+"value": "40.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M06",
+"periodName": "June",
+"value": "40.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M05",
+"periodName": "May",
+"value": "40.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M04",
+"periodName": "April",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M03",
+"periodName": "March",
+"value": "39.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M02",
+"periodName": "February",
+"value": "40.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M01",
+"periodName": "January",
+"value": "39.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M12",
+"periodName": "December",
+"value": "39.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M11",
+"periodName": "November",
+"value": "39.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M10",
+"periodName": "October",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M09",
+"periodName": "September",
+"value": "40.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M08",
+"periodName": "August",
+"value": "40.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M07",
+"periodName": "July",
+"value": "40.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M06",
+"periodName": "June",
+"value": "40.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M05",
+"periodName": "May",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M04",
+"periodName": "April",
+"value": "40.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M03",
+"periodName": "March",
+"value": "40.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M02",
+"periodName": "February",
+"value": "40.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M01",
+"periodName": "January",
+"value": "40.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M12",
+"periodName": "December",
+"value": "40.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M11",
+"periodName": "November",
+"value": "40.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M10",
+"periodName": "October",
+"value": "40.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M09",
+"periodName": "September",
+"value": "40.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M08",
+"periodName": "August",
+"value": "40.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M07",
+"periodName": "July",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M06",
+"periodName": "June",
+"value": "39.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M05",
+"periodName": "May",
+"value": "39.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M04",
+"periodName": "April",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M03",
+"periodName": "March",
+"value": "39.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M02",
+"periodName": "February",
+"value": "39.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M01",
+"periodName": "January",
+"value": "39.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "38.8",
+"footnotes": [
+{
+"code": "P",
+"text": "preliminary"
+}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "39.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "39.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "39.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "39.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "39.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "39.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "38.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "39.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "39.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "39.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "38.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "37.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "38.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "39.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "38.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "38.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "38.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "37.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "37.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "37.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "37.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "37.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "37.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "38.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "38.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "38.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "40.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "40.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "41.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "41.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "40.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "40.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "40.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "39.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "40.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "41.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "40.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "40.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "40.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "40.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "40.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "40.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "40.2",
+"footnotes": [
+{}
+]
+}
+],
+"CES4349300006": [
+{
+"year": "2009",
+"period": "M12",
+"periodName": "December",
+"value": "548.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M11",
+"periodName": "November",
+"value": "547.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M10",
+"periodName": "October",
+"value": "548.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M09",
+"periodName": "September",
+"value": "553.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M08",
+"periodName": "August",
+"value": "556.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M07",
+"periodName": "July",
+"value": "559.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M06",
+"periodName": "June",
+"value": "561.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M05",
+"periodName": "May",
+"value": "562.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M04",
+"periodName": "April",
+"value": "565.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M03",
+"periodName": "March",
+"value": "570.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M02",
+"periodName": "February",
+"value": "572.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2009",
+"period": "M01",
+"periodName": "January",
+"value": "578.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M12",
+"periodName": "December",
+"value": "580.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M11",
+"periodName": "November",
+"value": "584.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M10",
+"periodName": "October",
+"value": "589.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M09",
+"periodName": "September",
+"value": "592.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M08",
+"periodName": "August",
+"value": "595.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M07",
+"periodName": "July",
+"value": "597.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M06",
+"periodName": "June",
+"value": "598.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M05",
+"periodName": "May",
+"value": "601.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M04",
+"periodName": "April",
+"value": "602.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M03",
+"periodName": "March",
+"value": "601.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M02",
+"periodName": "February",
+"value": "600.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2008",
+"period": "M01",
+"periodName": "January",
+"value": "598.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M12",
+"periodName": "December",
+"value": "596.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M11",
+"periodName": "November",
+"value": "596.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M10",
+"periodName": "October",
+"value": "596.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M09",
+"periodName": "September",
+"value": "590.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M08",
+"periodName": "August",
+"value": "584.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M07",
+"periodName": "July",
+"value": "584.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M06",
+"periodName": "June",
+"value": "583.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M05",
+"periodName": "May",
+"value": "582.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M04",
+"periodName": "April",
+"value": "578.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M03",
+"periodName": "March",
+"value": "574.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M02",
+"periodName": "February",
+"value": "576.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2007",
+"period": "M01",
+"periodName": "January",
+"value": "575.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M12",
+"periodName": "December",
+"value": "575.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M11",
+"periodName": "November",
+"value": "571.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M10",
+"periodName": "October",
+"value": "569.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M09",
+"periodName": "September",
+"value": "566.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M08",
+"periodName": "August",
+"value": "565.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M07",
+"periodName": "July",
+"value": "565.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M06",
+"periodName": "June",
+"value": "562.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M05",
+"periodName": "May",
+"value": "558.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M04",
+"periodName": "April",
+"value": "554.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M03",
+"periodName": "March",
+"value": "551.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M02",
+"periodName": "February",
+"value": "545.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2006",
+"period": "M01",
+"periodName": "January",
+"value": "542.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M12",
+"periodName": "December",
+"value": "538.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M11",
+"periodName": "November",
+"value": "534.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M10",
+"periodName": "October",
+"value": "529.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M09",
+"periodName": "September",
+"value": "526.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M08",
+"periodName": "August",
+"value": "522.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M07",
+"periodName": "July",
+"value": "518.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M06",
+"periodName": "June",
+"value": "518.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M05",
+"periodName": "May",
+"value": "510.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M04",
+"periodName": "April",
+"value": "507.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M03",
+"periodName": "March",
+"value": "503.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M02",
+"periodName": "February",
+"value": "502.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2005",
+"period": "M01",
+"periodName": "January",
+"value": "498.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M12",
+"periodName": "December",
+"value": "495.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M11",
+"periodName": "November",
+"value": "494.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M10",
+"periodName": "October",
+"value": "497.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M09",
+"periodName": "September",
+"value": "488.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M08",
+"periodName": "August",
+"value": "484.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M07",
+"periodName": "July",
+"value": "484.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M06",
+"periodName": "June",
+"value": "481.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M05",
+"periodName": "May",
+"value": "479.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M04",
+"periodName": "April",
+"value": "483.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M03",
+"periodName": "March",
+"value": "477.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M02",
+"periodName": "February",
+"value": "473.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2004",
+"period": "M01",
+"periodName": "January",
+"value": "470.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M12",
+"periodName": "December",
+"value": "459.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M11",
+"periodName": "November",
+"value": "463.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M10",
+"periodName": "October",
+"value": "463.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M09",
+"periodName": "September",
+"value": "459.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M08",
+"periodName": "August",
+"value": "456.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M07",
+"periodName": "July",
+"value": "453.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M06",
+"periodName": "June",
+"value": "450.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M05",
+"periodName": "May",
+"value": "452.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M04",
+"periodName": "April",
+"value": "452.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M03",
+"periodName": "March",
+"value": "451.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M02",
+"periodName": "February",
+"value": "459.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2003",
+"period": "M01",
+"periodName": "January",
+"value": "452.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M12",
+"periodName": "December",
+"value": "454.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M11",
+"periodName": "November",
+"value": "456.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M10",
+"periodName": "October",
+"value": "457.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M09",
+"periodName": "September",
+"value": "456.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M08",
+"periodName": "August",
+"value": "455.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M07",
+"periodName": "July",
+"value": "448.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M06",
+"periodName": "June",
+"value": "449.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M05",
+"periodName": "May",
+"value": "448.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M04",
+"periodName": "April",
+"value": "446.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M03",
+"periodName": "March",
+"value": "445.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M02",
+"periodName": "February",
+"value": "450.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2002",
+"period": "M01",
+"periodName": "January",
+"value": "442.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M12",
+"periodName": "December",
+"value": "439.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M11",
+"periodName": "November",
+"value": "437.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M10",
+"periodName": "October",
+"value": "440.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M09",
+"periodName": "September",
+"value": "444.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M08",
+"periodName": "August",
+"value": "451.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M07",
+"periodName": "July",
+"value": "451.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M06",
+"periodName": "June",
+"value": "452.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M05",
+"periodName": "May",
+"value": "456.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M04",
+"periodName": "April",
+"value": "458.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M03",
+"periodName": "March",
+"value": "459.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M02",
+"periodName": "February",
+"value": "459.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2001",
+"period": "M01",
+"periodName": "January",
+"value": "460.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M12",
+"periodName": "December",
+"value": "462.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M11",
+"periodName": "November",
+"value": "462.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M10",
+"periodName": "October",
+"value": "460.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M09",
+"periodName": "September",
+"value": "459.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M08",
+"periodName": "August",
+"value": "458.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M07",
+"periodName": "July",
+"value": "457.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M06",
+"periodName": "June",
+"value": "458.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M05",
+"periodName": "May",
+"value": "452.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M04",
+"periodName": "April",
+"value": "453.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M03",
+"periodName": "March",
+"value": "452.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M02",
+"periodName": "February",
+"value": "450.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2000",
+"period": "M01",
+"periodName": "January",
+"value": "449.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M12",
+"periodName": "December",
+"value": "1130.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M11",
+"periodName": "November",
+"value": "1118.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M10",
+"periodName": "October",
+"value": "1114.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M09",
+"periodName": "September",
+"value": "1116.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M08",
+"periodName": "August",
+"value": "1109.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M07",
+"periodName": "July",
+"value": "1104.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M06",
+"periodName": "June",
+"value": "1092.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M05",
+"periodName": "May",
+"value": "1075.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M04",
+"periodName": "April",
+"value": "1064.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M03",
+"periodName": "March",
+"value": "1050.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M02",
+"periodName": "February",
+"value": "1045.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2019",
+"period": "M01",
+"periodName": "January",
+"value": "1043.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M12",
+"periodName": "December",
+"value": "1041.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M11",
+"periodName": "November",
+"value": "1040.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M10",
+"periodName": "October",
+"value": "1038.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M09",
+"periodName": "September",
+"value": "1028.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M08",
+"periodName": "August",
+"value": "1020.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M07",
+"periodName": "July",
+"value": "1012.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M06",
+"periodName": "June",
+"value": "1007.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M05",
+"periodName": "May",
+"value": "1004.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M04",
+"periodName": "April",
+"value": "992.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M03",
+"periodName": "March",
+"value": "980.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M02",
+"periodName": "February",
+"value": "971.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2018",
+"period": "M01",
+"periodName": "January",
+"value": "962.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M12",
+"periodName": "December",
+"value": "958.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M11",
+"periodName": "November",
+"value": "948.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M10",
+"periodName": "October",
+"value": "934.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M09",
+"periodName": "September",
+"value": "923.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M08",
+"periodName": "August",
+"value": "913.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M07",
+"periodName": "July",
+"value": "906.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M06",
+"periodName": "June",
+"value": "899.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M05",
+"periodName": "May",
+"value": "890.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M04",
+"periodName": "April",
+"value": "881.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M03",
+"periodName": "March",
+"value": "870.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M02",
+"periodName": "February",
+"value": "866.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2017",
+"period": "M01",
+"periodName": "January",
+"value": "862.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M12",
+"periodName": "December",
+"value": "860.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M11",
+"periodName": "November",
+"value": "847.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M10",
+"periodName": "October",
+"value": "838.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M09",
+"periodName": "September",
+"value": "832.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M08",
+"periodName": "August",
+"value": "826.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M07",
+"periodName": "July",
+"value": "819.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M06",
+"periodName": "June",
+"value": "813.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M05",
+"periodName": "May",
+"value": "808.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M04",
+"periodName": "April",
+"value": "801.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M03",
+"periodName": "March",
+"value": "795.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M02",
+"periodName": "February",
+"value": "787.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2016",
+"period": "M01",
+"periodName": "January",
+"value": "780.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M12",
+"periodName": "December",
+"value": "775.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M11",
+"periodName": "November",
+"value": "764.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M10",
+"periodName": "October",
+"value": "758.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M09",
+"periodName": "September",
+"value": "750.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M08",
+"periodName": "August",
+"value": "743.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M07",
+"periodName": "July",
+"value": "736.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M06",
+"periodName": "June",
+"value": "724.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M05",
+"periodName": "May",
+"value": "713.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M04",
+"periodName": "April",
+"value": "704.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M03",
+"periodName": "March",
+"value": "698.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M02",
+"periodName": "February",
+"value": "694.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2015",
+"period": "M01",
+"periodName": "January",
+"value": "683.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M12",
+"periodName": "December",
+"value": "676.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M11",
+"periodName": "November",
+"value": "674.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M10",
+"periodName": "October",
+"value": "665.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M09",
+"periodName": "September",
+"value": "662.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M08",
+"periodName": "August",
+"value": "660.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M07",
+"periodName": "July",
+"value": "655.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M06",
+"periodName": "June",
+"value": "646.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M05",
+"periodName": "May",
+"value": "639.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M04",
+"periodName": "April",
+"value": "630.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M03",
+"periodName": "March",
+"value": "629.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M02",
+"periodName": "February",
+"value": "624.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2014",
+"period": "M01",
+"periodName": "January",
+"value": "621.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M12",
+"periodName": "December",
+"value": "622.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M11",
+"periodName": "November",
+"value": "619.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M10",
+"periodName": "October",
+"value": "617.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M09",
+"periodName": "September",
+"value": "618.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M08",
+"periodName": "August",
+"value": "613.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M07",
+"periodName": "July",
+"value": "610.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M06",
+"periodName": "June",
+"value": "608.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M05",
+"periodName": "May",
+"value": "605.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M04",
+"periodName": "April",
+"value": "605.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M03",
+"periodName": "March",
+"value": "605.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M02",
+"periodName": "February",
+"value": "605.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2013",
+"period": "M01",
+"periodName": "January",
+"value": "605.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M12",
+"periodName": "December",
+"value": "613.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M11",
+"periodName": "November",
+"value": "606.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M10",
+"periodName": "October",
+"value": "603.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M09",
+"periodName": "September",
+"value": "600.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M08",
+"periodName": "August",
+"value": "598.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M07",
+"periodName": "July",
+"value": "596.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M06",
+"periodName": "June",
+"value": "595.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M05",
+"periodName": "May",
+"value": "594.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M04",
+"periodName": "April",
+"value": "591.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M03",
+"periodName": "March",
+"value": "586.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M02",
+"periodName": "February",
+"value": "585.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2012",
+"period": "M01",
+"periodName": "January",
+"value": "583.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M12",
+"periodName": "December",
+"value": "581.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M11",
+"periodName": "November",
+"value": "579.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M10",
+"periodName": "October",
+"value": "578.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M09",
+"periodName": "September",
+"value": "577.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M08",
+"periodName": "August",
+"value": "578.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M07",
+"periodName": "July",
+"value": "573.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M06",
+"periodName": "June",
+"value": "569.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M05",
+"periodName": "May",
+"value": "567.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M04",
+"periodName": "April",
+"value": "565.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M03",
+"periodName": "March",
+"value": "562.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M02",
+"periodName": "February",
+"value": "562.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2011",
+"period": "M01",
+"periodName": "January",
+"value": "561.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M12",
+"periodName": "December",
+"value": "560.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M11",
+"periodName": "November",
+"value": "560.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M10",
+"periodName": "October",
+"value": "557.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M09",
+"periodName": "September",
+"value": "555.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M08",
+"periodName": "August",
+"value": "554.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M07",
+"periodName": "July",
+"value": "553.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M06",
+"periodName": "June",
+"value": "558.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M05",
+"periodName": "May",
+"value": "554.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M04",
+"periodName": "April",
+"value": "553.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M03",
+"periodName": "March",
+"value": "553.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M02",
+"periodName": "February",
+"value": "547.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2010",
+"period": "M01",
+"periodName": "January",
+"value": "548.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M10",
+"periodName": "October",
+"latest": "true",
+"value": "1633.8",
+"footnotes": [
+{
+"code": "P",
+"text": "preliminary"
+}
+]
+},
+{
+"year": "2026",
+"period": "M09",
+"periodName": "September",
+"value": "1633.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M08",
+"periodName": "August",
+"value": "1632.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M07",
+"periodName": "July",
+"value": "1643.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M06",
+"periodName": "June",
+"value": "1631.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M05",
+"periodName": "May",
+"value": "1631.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M04",
+"periodName": "April",
+"value": "1622.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M03",
+"periodName": "March",
+"value": "1617.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M02",
+"periodName": "February",
+"value": "1614.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2026",
+"period": "M01",
+"periodName": "January",
+"value": "1615.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M12",
+"periodName": "December",
+"value": "1621.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M11",
+"periodName": "November",
+"value": "1628.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M10",
+"periodName": "October",
+"value": "1617.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M09",
+"periodName": "September",
+"value": "1636.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M08",
+"periodName": "August",
+"value": "1652.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M07",
+"periodName": "July",
+"value": "1644.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M06",
+"periodName": "June",
+"value": "1644.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M05",
+"periodName": "May",
+"value": "1647.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M04",
+"periodName": "April",
+"value": "1652.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M03",
+"periodName": "March",
+"value": "1653.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M02",
+"periodName": "February",
+"value": "1651.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2025",
+"period": "M01",
+"periodName": "January",
+"value": "1654.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M12",
+"periodName": "December",
+"value": "1663.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M11",
+"periodName": "November",
+"value": "1665.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M10",
+"periodName": "October",
+"value": "1662.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M09",
+"periodName": "September",
+"value": "1660.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M08",
+"periodName": "August",
+"value": "1662.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M07",
+"periodName": "July",
+"value": "1660.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M06",
+"periodName": "June",
+"value": "1653.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M05",
+"periodName": "May",
+"value": "1647.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M04",
+"periodName": "April",
+"value": "1637.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M03",
+"periodName": "March",
+"value": "1638.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M02",
+"periodName": "February",
+"value": "1643.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2024",
+"period": "M01",
+"periodName": "January",
+"value": "1643.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M12",
+"periodName": "December",
+"value": "1631.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M11",
+"periodName": "November",
+"value": "1625.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M10",
+"periodName": "October",
+"value": "1625.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M09",
+"periodName": "September",
+"value": "1625.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M08",
+"periodName": "August",
+"value": "1619.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M07",
+"periodName": "July",
+"value": "1614.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M06",
+"periodName": "June",
+"value": "1621.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M05",
+"periodName": "May",
+"value": "1628.5",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M04",
+"periodName": "April",
+"value": "1631.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M03",
+"periodName": "March",
+"value": "1629.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M02",
+"periodName": "February",
+"value": "1665.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2023",
+"period": "M01",
+"periodName": "January",
+"value": "1676.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M12",
+"periodName": "December",
+"value": "1681.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M11",
+"periodName": "November",
+"value": "1694.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M10",
+"periodName": "October",
+"value": "1704.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M09",
+"periodName": "September",
+"value": "1708.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M08",
+"periodName": "August",
+"value": "1714.8",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M07",
+"periodName": "July",
+"value": "1724.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M06",
+"periodName": "June",
+"value": "1734.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M05",
+"periodName": "May",
+"value": "1740.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M04",
+"periodName": "April",
+"value": "1742.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M03",
+"periodName": "March",
+"value": "1748.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M02",
+"periodName": "February",
+"value": "1731.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2022",
+"period": "M01",
+"periodName": "January",
+"value": "1702.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M12",
+"periodName": "December",
+"value": "1680.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M11",
+"periodName": "November",
+"value": "1653.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M10",
+"periodName": "October",
+"value": "1629.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M09",
+"periodName": "September",
+"value": "1587.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M08",
+"periodName": "August",
+"value": "1551.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M07",
+"periodName": "July",
+"value": "1549.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M06",
+"periodName": "June",
+"value": "1489.6",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M05",
+"periodName": "May",
+"value": "1465.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M04",
+"periodName": "April",
+"value": "1451.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M03",
+"periodName": "March",
+"value": "1439.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M02",
+"periodName": "February",
+"value": "1426.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2021",
+"period": "M01",
+"periodName": "January",
+"value": "1418.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M12",
+"periodName": "December",
+"value": "1410.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M11",
+"periodName": "November",
+"value": "1404.3",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M10",
+"periodName": "October",
+"value": "1345.1",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M09",
+"periodName": "September",
+"value": "1315.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M08",
+"periodName": "August",
+"value": "1280.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M07",
+"periodName": "July",
+"value": "1234.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M06",
+"periodName": "June",
+"value": "1229.2",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M05",
+"periodName": "May",
+"value": "1147.7",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M04",
+"periodName": "April",
+"value": "1115.0",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M03",
+"periodName": "March",
+"value": "1189.9",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M02",
+"periodName": "February",
+"value": "1171.4",
+"footnotes": [
+{}
+]
+},
+{
+"year": "2020",
+"period": "M01",
+"periodName": "January",
+"value": "1154.9",
+"footnotes": [
+{}
+]
+}
+]
+}
