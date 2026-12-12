@@ -1,0 +1,118 @@
+{
+ "RET": [
+  "CES4200000001",
+  "Retail trade, all employees (thous.)"
+ ],
+ "WAR": [
+  "CES4349300001",
+  "Warehousing and storage, all employees (thous.)"
+ ],
+ "COU": [
+  "CES4349200001",
+  "Couriers and messengers, all employees (thous.)"
+ ],
+ "R441": [
+  "CES4244100001",
+  "Motor vehicle and parts dealers"
+ ],
+ "R444": [
+  "CES4244400001",
+  "Building material and garden equipment and supplies dealers"
+ ],
+ "R445": [
+  "CES4244500001",
+  "Food and beverage retailers"
+ ],
+ "R449": [
+  "CES4244900001",
+  "Furniture, home furnishings, electronics, and appliance retailers"
+ ],
+ "R455": [
+  "CES4245500001",
+  "General merchandise retailers"
+ ],
+ "R456": [
+  "CES4245600001",
+  "Health and personal care retailers"
+ ],
+ "R457": [
+  "CES4245700001",
+  "Gasoline stations and fuel dealers"
+ ],
+ "R458": [
+  "CES4245800001",
+  "Clothing, clothing accessories, shoe, and jewelry retailers"
+ ],
+ "R459": [
+  "CES4245900001",
+  "Sporting goods, hobby, musical instrument, book, and miscellaneous retailers"
+ ],
+ "HLT": [
+  "CES6562000001",
+  "Health care, all employees (placebo)"
+ ],
+ "PRO": [
+  "CES6054000001",
+  "Professional, scientific, and technical services (placebo)"
+ ],
+ "WHL": [
+  "CES4142000001",
+  "Wholesale trade"
+ ],
+ "MFG": [
+  "CES3000000001",
+  "Manufacturing"
+ ],
+ "TNF": [
+  "CES0000000001",
+  "Total nonfarm"
+ ],
+ "AHE_PNS": [
+  "CES4200000008",
+  "Retail AHE, production and nonsupervisory employees ($)"
+ ],
+ "AHE_ALL": [
+  "CES4200000003",
+  "Retail AHE, all employees ($), from 2006M3"
+ ],
+ "AWH_PNS": [
+  "CES4200000007",
+  "Retail average weekly hours, production and nonsupervisory"
+ ],
+ "AWH_ALL": [
+  "CES4200000002",
+  "Retail average weekly hours, all employees, from 2006M3"
+ ],
+ "PNS": [
+  "CES4200000006",
+  "Retail production and nonsupervisory employees (thous.)"
+ ],
+ "HRS_PNS": [
+  "CES4200000034",
+  "Retail index of aggregate weekly hours, production and nonsupervisory (2002=100)"
+ ],
+ "HRS_ALL": [
+  "CES4200000016",
+  "Retail index of aggregate weekly hours, all employees (2006=100), from 2006M3"
+ ],
+ "AHE_PRIV_PNS": [
+  "CES0500000008",
+  "Total private AHE, production and nonsupervisory ($)"
+ ],
+ "CPI": [
+  "CUSR0000SA0",
+  "CPI-U, all items, SA (1982-84=100)"
+ ],
+ "UNR": [
+  "LNS14000000",
+  "Unemployment rate, SA (%)"
+ ],
+ "ECI_RET": [
+  "CIS2024120000000I",
+  "ECI wages and salaries, private industry, retail trade, SA (Dec 2005=100)"
+ ],
+ "ECI_PRIV": [
+  "CIS2020000000000I",
+  "ECI wages and salaries, private industry, SA (Dec 2005=100)"
+ ]
+}
